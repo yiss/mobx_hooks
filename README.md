@@ -1,3 +1,5 @@
+
+
 [![MIT license](https://img.shields.io/badge/License-MIT-blue.svg)](https://lbesson.mit-license.org/) [![codecov](https://codecov.io/gh/yiss/mobx_hooks/branch/master/graph/badge.svg)](https://codecov.io/gh/yiss/mobx_hooks) ![Build](https://github.com/yiss/mobx_hooks/workflows/Build/badge.svg) [![pub package](https://img.shields.io/pub/v/mobx_hooks.svg)](https://pub.dartlang.org/packages/mobx_hooks)
 
 <img src="https://github.com/yiss/mobx_hooks/raw/master/mobx_hooks.png" width="300">
@@ -22,7 +24,7 @@ This package was inspired and uses the following packages as dependecnies
 Just add the dependency to mobx_hooks in your pubspec.yaml :
 
 ```yaml
-dependecies:
+dependencies:
   mobx_hooks: latest
 ```
 
